@@ -1,6 +1,7 @@
 # Gradle files
 .gradle/
 build/
+*gradle*
 
 # Local configuration file (sdk path, etc)
 local.properties
@@ -32,3 +33,12 @@ google-services.json
 
 # Android Profiling
 *.hprof
+
+# Hyperskill
+course-info.yaml
+Secret Diary/*
+!Secret Diary/task/
+Secret Diary/task/src/main/res
+
+# Other
+.DS_Store
